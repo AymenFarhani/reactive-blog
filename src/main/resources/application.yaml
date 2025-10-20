@@ -1,8 +1,8 @@
 spring:
   r2dbc:
-    url: r2dbc:postgresql://localhost:5432/blogdb
-    username: postgres
-    password: 12345
+    url: r2dbc:postgresql://localhost:5432/DATABASE_NAME
+    username: YOUR_USERNAME
+    password: YOUR_PASSWORD
     pool:
       initial-size: 5
       max-size: 20
