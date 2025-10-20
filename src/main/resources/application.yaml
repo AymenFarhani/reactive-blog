@@ -1,0 +1,16 @@
+spring:
+  r2dbc:
+    url: r2dbc:postgresql://localhost:5432/blogdb
+    username: postgres
+    password: 12345
+    pool:
+      initial-size: 5
+      max-size: 20
+  sql:
+    init:
+      mode: always
+
+logging:
+  level:
+    com.example.blog: DEBUG
+    org.springframework.r2dbc: DEBUG
